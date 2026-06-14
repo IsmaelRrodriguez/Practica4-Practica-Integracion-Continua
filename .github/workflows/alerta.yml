@@ -14,5 +14,5 @@ jobs:
           curl -H "Title: Deploy/Push Alert" \
                -H "Priority: urgent" \
                -H "Tags: rocket,computer" \
-               -d "Se ha subido nuevo código por Elias Ruiz." \
+               -d "Se ha subido nuevo código por Ismael Rodriguez." \
                https://ntfy.sh/devops-itla
